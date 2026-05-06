@@ -115,7 +115,7 @@
             Controls.Add(numTrials);
             Controls.Add(label1);
             Name = "Form1";
-            Text = "Form1";
+            Text = "Monty Hall Problem simulator";
             ((System.ComponentModel.ISupportInitialize)numTrials).EndInit();
             ResumeLayout(false);
             PerformLayout();
